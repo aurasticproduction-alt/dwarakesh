@@ -35,7 +35,7 @@ export async function GET(req: NextRequest) {
         .toBuffer()
     }
 
-    return new NextResponse(jpegBuffer, {
+    return new NextResponse(jpegBuffer as any, {
       headers: {
         'Content-Type': 'image/jpeg',
         'Cache-Control': 'public, max-age=31536000, immutable',
